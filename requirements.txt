@@ -1,0 +1,2 @@
+# vocab-forge uses only the Python 3.12 standard library.
+# No third-party dependencies are required.
